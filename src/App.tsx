@@ -196,7 +196,7 @@ class App extends React.Component {
                     <ValueBand />
                     {/* <UseCasesSection /> */}
                     {/* <LogoBand /> */}
-                    <ThreeColumnSection />
+                    {/* <ThreeColumnSection /> */}
                     <CTASection />
                   </>
                 }

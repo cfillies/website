@@ -67,8 +67,8 @@ class Contact extends React.Component<{}, ContactState> {
   private send_mail = async () => {
     let mongo: IMongoOption = {
       usemongo: true,
-      semmongoserverurl: "https://azurewebsites.net",
-      semmongoserverurlBackup: "https://azurewebsites.net",
+      semmongoserverurl: "https://semmongo4.azurewebsites.net/api/",
+      semmongoserverurlBackup: "https://semmongo4.azurewebsites.net/api/",
       documents: "",
       backup: "SDX_backup",
       templates: "Templates",
